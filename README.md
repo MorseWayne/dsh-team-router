@@ -1,3 +1,5 @@
+> **Moved:** This project has been renamed and succeeded by **[MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus)** (npm package: `dsh-octopus`). This repository is archived for historical reference.
+
 <div align="center">
 
 <img src="docs/images/hero-banner.en.svg" alt="dsh-team-router — Route every task to the right model or local CLI agent" width="100%" />
