@@ -1,3 +1,5 @@
+> **已迁移：** 本项目已更名升级为 **[MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus)**（npm 包名：`dsh-octopus`）。当前仓库仅作历史归档。
+
 <div align="center">
 
 <img src="docs/images/hero-banner.svg" alt="dsh-team-router — 让最拿手的模型与本机 Agent，干最擅长的活" width="100%" />
